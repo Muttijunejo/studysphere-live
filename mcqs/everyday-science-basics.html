@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Everyday Science MCQs — StudySphere</title>
+<meta name="description" content="Everyday Science MCQs with Show Answers — free practice for SPSC, FPSC, PST/JEST and all screening tests at StudySphere." />
+<link rel="canonical" href="https://muttijunejo.github.io/studysphere-live/mcqs/everyday-science-basics.html">
+<style>
+:root{--bg:#f6f1e7;--surface:#fffdf8;--ink:#1d2420;--ink2:#5a665f;--line:#ddd3bf;--accent:#1e7a46;--accent-soft:#e3efe4;--wrong:#b3352b;--wrong-soft:#f9e7e4;--r:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding:20px 16px 48px}
+header.site{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+a.back{color:var(--accent);text-decoration:none;font-weight:600;font-size:.92rem}
+h1{font-size:1.7rem;margin:10px 0 4px}
+.sub{color:var(--ink2);margin:0 0 18px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 22px}
+button.showall{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 20px;font-weight:700;cursor:pointer;font-size:.95rem}
+.score{font-weight:700;color:var(--accent)}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:16px}
+.q h3{margin:0 0 12px;font-size:1.05rem}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;font-size:.97rem;width:100%}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
+body.show .opt.correct{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+body.show .opt.sel.wrongpick{border-color:var(--wrong);background:var(--wrong-soft)}
+.exp{display:none;margin:12px 0 0;color:var(--ink2);font-size:.93rem;border-top:1px dashed var(--line);padding-top:10px}
+body.show .exp{display:block}
+footer{color:var(--ink2);font-size:.88rem;margin-top:28px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="StudySphere">
+<meta property="og:title" content="Everyday Science MCQs — StudySphere">
+<meta property="og:description" content="Everyday Science MCQs with Show Answers — free practice for SPSC, FPSC, PST/JEST and all screening tests at StudySphere.">
+<meta property="og:url" content="https://muttijunejo.github.io/studysphere-live/mcqs/everyday-science-basics.html">
+<meta property="og:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Everyday Science MCQs — StudySphere">
+<meta name="twitter:description" content="Everyday Science MCQs with Show Answers — free practice for SPSC, FPSC, PST/JEST and all screening tests at StudySphere.">
+<meta name="twitter:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "StudySphere Home",
+      "item": "https://muttijunejo.github.io/studysphere-live/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Everyday Science MCQs",
+      "item": "https://muttijunejo.github.io/studysphere-live/mcqs/everyday-science-basics.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a class="logo" href="../index.html">Study<span>Sphere</span></a><a class="back" href="../index.html">← Back to StudySphere</a></header>
+<h1>EVERYDAY SCIENCE MCQs</h1>
+<p class="sub">Everyday Science — Topic: Everyday Science Basics. Option par click karke apna jawab chunein, phir <b>Show Answers</b> dabayein — sahi jawab sabz rang mein nazar ayega aur sath wazahat bhi.</p>
+
+<div id="quiz"></div>
+<div class="bar"><button class="showall" id="toggleBtn" onclick="toggleAnswers()">SHOW ANSWERS</button><span class="score" id="scoreLine"></span></div>
+<footer>Ye MCQs StudySphere (MR Academy) ki apni tayyar karda hain. Mazeed sawal is topic mein step by step add ho rahe hain. <a class="back" href="../index.html">Home par wapas jayein</a></footer>
+</div>
+<script>
+var QUESTIONS = [{"q": "On a cold winter morning, why can you see your own breath in the air?", "opts": ["The warm air from your lungs cools and its water vapour condenses", "Your lungs release smoke", "Cold air makes your breath glow", "Your breath turns into ice at once"], "a": 0, "exp": "Warm breath contains water vapour that condenses into tiny droplets when it meets cold air."}, {"q": "Why does a glass of cold water get drops of water on its outside on a hot day?", "opts": ["Water leaks through the glass", "Cold water attracts rain", "The ice inside melts through the glass", "Water vapour from the air condenses on the cold surface"], "a": 3, "exp": "Water vapour in the warm air cools on the cold glass and changes into liquid drops."}, {"q": "A cut apple turns brown after some time in the open air. What causes this change?", "opts": ["The apple loses its sweetness", "Sunlight dries the apple", "Oxygen in the air reacts with the cut surface", "The apple absorbs dust from the air"], "a": 2, "exp": "Oxygen reacts with the exposed flesh of the apple and turns it brown."}, {"q": "Why do we boil water before drinking it when its safety is in doubt?", "opts": ["Boiling makes water taste sweet", "Boiling removes the colour of water", "Boiling adds minerals to the water", "Boiling kills most germs in the water"], "a": 3, "exp": "High heat kills most disease-causing germs present in the water."}, {"q": "Why does oil float on water when the two are mixed?", "opts": ["Water pushes oil upwards with a magnet", "Oil is heavier than water", "Oil is lighter than water and does not mix with it", "Oil evaporates from the surface"], "a": 2, "exp": "Oil is less dense than water, so it stays on top instead of sinking."}, {"q": "Why does a big iron ship float on water although a small iron nail sinks?", "opts": ["The ship is filled with air, so its average density is less than water", "Iron becomes light in seawater", "The ship's engines push it up", "Seawater is heavier than iron"], "a": 0, "exp": "The hollow ship displaces enough water that its overall density is lower than water, so it floats."}, {"q": "Why do clothes dry faster on a windy day than on a still day?", "opts": ["Wind makes the cloth thinner", "Wind heats the clothes", "Wind adds soap to the clothes", "Wind carries away the water vapour around the clothes"], "a": 3, "exp": "Moving air removes water vapour from around the cloth, so evaporation speeds up."}, {"q": "Why does the sky look blue during the day?", "opts": ["The air scatters blue sunlight more than other colours", "The sea reflects its colour onto the sky", "Clouds paint the sky blue", "The Sun gives out only blue light"], "a": 0, "exp": "Tiny air molecules scatter short blue wavelengths of sunlight more strongly than other colours."}, {"q": "Why does the Sun look red when it sets in the evening?", "opts": ["Sunlight travels a longer path through air, and blue light is scattered away", "The Sun cools down and changes colour", "The Moon blocks the Sun's yellow light", "Dust turns the Sun red"], "a": 0, "exp": "At sunset sunlight passes through more air, so blue light is scattered away and red light reaches our eyes."}, {"q": "Why do stars seem to twinkle while planets shine steadily?", "opts": ["Stars move quickly across the sky", "Starlight passes through moving layers of air, while planets look like small discs", "Planets make their own steady light", "Stars are closer to the Earth"], "a": 1, "exp": "Starlight is bent unevenly by moving air, while the wider discs of planets are less affected."}, {"q": "Why is the Moon visible at night even though it gives out no light of its own?", "opts": ["It stores sunlight during the day", "It burns gases on its surface", "It reflects sunlight towards the Earth", "It is lit by the stars"], "a": 2, "exp": "The Moon reflects the Sun's light, and that reflected light reaches our eyes."}, {"q": "Why does the Moon seem to change shape through the month?", "opts": ["The Moon grows and shrinks", "Clouds cover parts of the Moon", "We see different parts of the sunlit side of the Moon as it moves around the Earth", "The Moon moves closer and farther away"], "a": 2, "exp": "As the Moon orbits the Earth, the amount of its sunlit side facing us changes."}, {"q": "Why can we not see the stars during the daytime?", "opts": ["Stars go out during the day", "The Earth turns away from all stars", "Bright sunlight scattered in the air hides the faint starlight", "Clouds cover the stars every day"], "a": 2, "exp": "The bright scattered sunlight in the daytime sky outshines the faint light of the stars."}, {"q": "Light from the Sun takes about how long to reach the Earth?", "opts": ["About 8 minutes", "About 8 seconds", "About 8 hours", "About 8 days"], "a": 0, "exp": "Sunlight travels about 150 million kilometres at 300,000 km/s, taking roughly 8 minutes."}, {"q": "Which of these travels the fastest?", "opts": ["Light in a vacuum", "A fast jet aeroplane", "Sound in air", "A speeding bullet"], "a": 0, "exp": "Light travels at about 300,000 kilometres per second, far faster than sound or any aircraft."}, {"q": "Why do we see lightning before we hear the thunder?", "opts": ["Lightning happens after thunder", "Our eyes react faster than our ears", "Light travels much faster than sound", "Thunder is made by clouds far away"], "a": 2, "exp": "Light reaches us almost at once, while sound travels much more slowly through the air."}, {"q": "On a mountain top, water boils at a temperature below 100°C. What is the reason?", "opts": ["The Sun is weaker on a mountain", "The water is colder on a mountain", "There is less oxygen on a mountain", "The air pressure is lower at high places"], "a": 3, "exp": "Lower air pressure at high altitude lets water boil at a lower temperature."}, {"q": "A bottle of water left outside on a night when the temperature falls to -5°C will most likely...", "opts": ["Turn into ice", "Boil", "Stay liquid all night", "Evaporate completely"], "a": 0, "exp": "Pure water freezes at 0°C, so at -5°C it will turn into ice."}, {"q": "What is the normal temperature of a healthy human body?", "opts": ["90°F", "98.6°F", "102°F", "110°F"], "a": 1, "exp": "A healthy human body is normally about 98.6°F, which is 37°C."}, {"q": "Why does a woollen sweater keep us warm in winter?", "opts": ["Wool produces heat by itself", "Wool makes the skin thicker", "Wool blocks sunlight", "Wool traps air, which is a poor conductor of heat"], "a": 3, "exp": "The air trapped in wool slows the loss of body heat to the cold outside."}, {"q": "Why does a metal spoon feel colder than a wooden spoon kept in the same room?", "opts": ["Metal is always colder than wood", "Metal stores cold from the night", "Wood warms your hand", "Metal carries heat away from your hand faster than wood"], "a": 3, "exp": "Metal is a good conductor, so it quickly takes heat from your hand, while wood does not."}, {"q": "Which gas is needed for a fire to keep burning?", "opts": ["Nitrogen", "Carbon dioxide", "Oxygen", "Hydrogen"], "a": 2, "exp": "Burning needs oxygen, which is why a fire goes out when its air supply is cut off."}, {"q": "Why does a candle flame go out when a glass is placed over it?", "opts": ["The glass cools the flame", "The oxygen inside the glass is used up", "The glass blocks the light", "The wax melts too fast"], "a": 1, "exp": "The flame uses up the oxygen trapped under the glass and then dies."}, {"q": "In a pressure cooker, food cooks faster mainly because...", "opts": ["The cooker is made of strong metal", "Steam makes the food softer", "The cooker adds extra heat from its walls", "Higher pressure raises the boiling point of water, so food cooks at a higher temperature"], "a": 3, "exp": "Under higher pressure water boils above 100°C, so food cooks faster at the higher temperature."}, {"q": "What causes the change of seasons on the Earth?", "opts": ["The Earth moves closer to and farther from the Sun", "Clouds block the Sun in winter", "The Moon changes its distance from the Earth", "The tilt of the Earth's axis as it moves around the Sun"], "a": 3, "exp": "The Earth's tilted axis makes sunlight fall more directly on one half of the Earth at a time."}, {"q": "Why do we have day and night on the Earth?", "opts": ["The Sun moves around the Earth", "The Moon blocks the Sun at night", "The Earth rotates on its own axis", "Clouds cover the Sun at night"], "a": 2, "exp": "As the Earth spins on its axis, each part turns towards the Sun for day and away for night."}, {"q": "How long does the Earth take to complete one full turn on its axis?", "opts": ["12 hours", "24 hours", "30 days", "365 days"], "a": 1, "exp": "One full rotation of the Earth takes about 24 hours, which is one day."}, {"q": "How long does the Earth take to go once around the Sun?", "opts": ["One month", "About one year", "Six months", "About ten years"], "a": 1, "exp": "The Earth completes one revolution around the Sun in about 365 days."}, {"q": "Which planet gets its red colour from the rusty dust on its surface?", "opts": ["Mars", "Venus", "Jupiter", "Mercury"], "a": 0, "exp": "Mars looks red because its surface is covered with rusty red dust."}, {"q": "About 1,300 Earths could fit inside which planet?", "opts": ["Saturn", "Jupiter", "Neptune", "Earth"], "a": 1, "exp": "Jupiter is so large that about 1,300 Earths could fit inside it."}, {"q": "Which planet takes the shortest time to go once around the Sun?", "opts": ["Mercury", "Earth", "Venus", "Mars"], "a": 0, "exp": "Mercury is nearest the Sun, so it completes one orbit in only about 88 days."}, {"q": "Which planet is famous for its bright rings?", "opts": ["Jupiter", "Venus", "Mars", "Saturn"], "a": 3, "exp": "Saturn is surrounded by wide rings made of ice and rock."}, {"q": "Why is Venus hotter than Mercury, although Mercury is closer to the Sun?", "opts": ["Venus has a thick atmosphere that traps heat", "Venus spins faster than Mercury", "Venus is bigger than Mercury", "Mercury has no sunlight"], "a": 0, "exp": "Venus has a thick atmosphere of carbon dioxide that traps heat, making it the hottest planet."}, {"q": "Which star is nearest to the Earth?", "opts": ["The Pole Star", "Sirius", "The Sun", "Alpha Centauri"], "a": 2, "exp": "The Sun is the star closest to the Earth."}, {"q": "Which gas do green plants take in from the air to make their food?", "opts": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon dioxide"], "a": 3, "exp": "Plants take in carbon dioxide and use it with sunlight and water to make food."}, {"q": "Which gas is released by green plants during photosynthesis?", "opts": ["Carbon dioxide", "Oxygen", "Nitrogen", "Smoke"], "a": 1, "exp": "During photosynthesis plants release oxygen into the air."}, {"q": "Which part of a green plant is the main place where food is made?", "opts": ["Root", "Stem", "Leaf", "Flower"], "a": 2, "exp": "Leaves contain chlorophyll, which captures sunlight to make food."}, {"q": "A molecule of water is made of two hydrogen atoms and one oxygen atom. How is this written as a chemical formula?", "opts": ["CO2", "H2O", "O2", "NaCl"], "a": 1, "exp": "A water molecule has two hydrogen atoms and one oxygen atom, written as H2O."}, {"q": "What is the chemical formula of common table salt?", "opts": ["NaCl", "KCl", "CaCO3", "HCl"], "a": 0, "exp": "Common salt is sodium chloride, made of sodium and chlorine, written as NaCl."}, {"q": "The chemical symbol Au comes from the Latin word aurum. Which metal does it stand for?", "opts": ["Silver", "Gold", "Argon", "Aluminium"], "a": 1, "exp": "Gold has the chemical symbol Au, from its Latin name aurum."}, {"q": "Which metal is a liquid at room temperature?", "opts": ["Iron", "Mercury", "Copper", "Aluminium"], "a": 1, "exp": "Mercury is the only common metal that stays liquid at room temperature."}, {"q": "A weather forecaster wants to know whether the air pressure is rising or falling. Which instrument will she use?", "opts": ["Thermometer", "Altimeter", "Speedometer", "Barometer"], "a": 3, "exp": "A barometer measures the pressure of the air around us."}, {"q": "Why do we feel thirsty after eating very salty food?", "opts": ["Salt dries the mouth directly", "Salt makes the stomach hot", "Salt increases the need for water to balance the body's salts", "Salt blocks the throat"], "a": 2, "exp": "Extra salt in the blood makes the body ask for water to restore its balance."}, {"q": "Why do we breathe faster when we run?", "opts": ["Running makes the lungs bigger", "Running heats the nose", "The body needs more oxygen and must remove more carbon dioxide", "The heart stops while running"], "a": 2, "exp": "Working muscles use more oxygen, so breathing speeds up to supply it."}, {"q": "Which organ in the human body pumps blood around the body?", "opts": ["Heart", "Liver", "Lung", "Kidney"], "a": 0, "exp": "The heart pumps blood through the body all day long."}, {"q": "A baby is born with about 300 bones, but many join together as it grows. How many bones does a normal adult have?", "opts": ["106", "156", "256", "206"], "a": 3, "exp": "An adult human skeleton normally has 206 bones."}, {"q": "Which bone protects the brain?", "opts": ["Rib cage", "Skull", "Backbone", "Shoulder bone"], "a": 1, "exp": "The skull is the bony case that protects the brain."}, {"q": "Why does milk turn sour if it is left out in warm weather?", "opts": ["Heat melts the milk", "Germs in the milk grow quickly in warmth and make acid", "The milk absorbs dust", "Warmth removes the milk's fat"], "a": 1, "exp": "Warmth helps bacteria grow in milk, and they turn its sugar into sour acid."}, {"q": "Why does a rainbow appear in the sky after rain?", "opts": ["Rain washes the sky clean", "Sunlight is split into colours by raindrops", "Clouds paint colours in the sky", "The Sun changes colour after rain"], "a": 1, "exp": "Raindrops bend and split sunlight into its seven colours, forming a rainbow."}, {"q": "What is the main source of light and heat for the Earth?", "opts": ["The Sun", "The stars", "The Moon", "Fire on Earth"], "a": 0, "exp": "The Sun gives the Earth almost all of its light and heat."}];
+var picked = {};
+var quiz = document.getElementById('quiz');
+QUESTIONS.forEach(function(item, qi){
+  var card = document.createElement('div'); card.className = 'q';
+  var h = document.createElement('h3'); h.textContent = (qi+1) + '. ' + item.q; card.appendChild(h);
+  var box = document.createElement('div'); box.className = 'opts';
+  item.opts.forEach(function(text, oi){
+    var b = document.createElement('button'); b.className = 'opt' + (oi === item.a ? ' correct' : '');
+    b.textContent = 'ABCD'[oi] + '. ' + text;
+    b.onclick = function(){
+      picked[qi] = oi;
+      box.querySelectorAll('.opt').forEach(function(x){ x.classList.remove('sel','wrongpick'); });
+      b.classList.add('sel');
+      if (document.body.classList.contains('show') && oi !== item.a) b.classList.add('wrongpick');
+      updateScore();
+    };
+    box.appendChild(b);
+  });
+  card.appendChild(box);
+  var e = document.createElement('p'); e.className = 'exp'; e.textContent = 'Wazahat: ' + item.exp; card.appendChild(e);
+  quiz.appendChild(card);
+});
+function updateScore(){
+  if (!document.body.classList.contains('show')) return;
+  var c = 0, t = 0;
+  QUESTIONS.forEach(function(item, qi){ if (qi in picked){ t++; if (picked[qi] === item.a) c++; } });
+  document.getElementById('scoreLine').textContent = t ? ('Aap ke ' + c + ' / ' + QUESTIONS.length + ' durust (attempted ' + t + ')') : '';
+}
+function toggleAnswers(){
+  var on = document.body.classList.toggle('show');
+  document.getElementById('toggleBtn').textContent = on ? 'HIDE ANSWERS' : 'SHOW ANSWERS';
+  document.querySelectorAll('.opt.sel').forEach(function(b){
+    var qi = Array.prototype.indexOf.call(quiz.children, b.closest('.q'));
+  });
+  // mark wrong picks
+  QUESTIONS.forEach(function(item, qi){
+    if (qi in picked && picked[qi] !== item.a && on){
+      quiz.children[qi].querySelectorAll('.opt')[picked[qi]].classList.add('wrongpick');
+    }
+  });
+  updateScore();
+}
+</script>
+</body>
+</html>
