@@ -710,6 +710,77 @@ html[data-theme="dark"] .sp-premium{background:#12291a;border-color:#2f7d4f}
 .sp-fbtn{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;min-height:36px;color:var(--ink)}
 .sp-fbtn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 </style>
+<style id="ss-wave2-style">
+/* ===== WAVE 2 VISUAL REFRESH (1 Dec 2026) — design layer only =====
+   Professional navy family, evolved: gradient hero band with a soft sky glow,
+   glass stat chips, 18px cards with layered shadows + hover lift, gradient
+   pill buttons, accent-bar section headers, navy gradient footer.
+   No content, link, data or wiring changes. */
+:root{--r-lg:18px;--r-md:12px;--r-sm:10px;--shadow:0 1px 2px rgba(11,45,105,.05),0 6px 16px rgba(11,45,105,.05),0 18px 42px rgba(11,45,105,.07)}
+html[data-theme="light"]{--r-lg:18px;--r-md:12px;--r-sm:10px;--shadow:0 1px 2px rgba(11,45,105,.05),0 6px 16px rgba(11,45,105,.05),0 18px 42px rgba(11,45,105,.07)}
+html[data-theme="dark"]{--r-lg:18px;--r-md:12px;--r-sm:10px;--shadow:0 1px 3px rgba(0,0,0,.45),0 14px 34px rgba(0,0,0,.38)}
+@media (prefers-color-scheme:dark){:root{--r-lg:18px;--r-md:12px;--r-sm:10px}}
+/* --- hero --- */
+.ss2-hero{background:linear-gradient(125deg,#0b3d91 0%,#1450b4 55%,#2563eb 130%);border-radius:18px;box-shadow:0 16px 40px rgba(11,45,105,.22)}
+html[data-theme="dark"] .ss2-hero{background:linear-gradient(125deg,#0a224e 0%,#0b3d91 60%,#1d5fd6 130%)}
+#page-home .ss2-hero{background:radial-gradient(640px 260px at 88% -60px,rgba(56,189,248,.30),rgba(56,189,248,0) 62%),linear-gradient(122deg,#081226 0%,#0b3d91 54%,#2563eb 135%)}
+.ss2-hero .ss2-kicker{color:#a9c8ff}
+.hero,.quotebanner{background:linear-gradient(125deg,#0b3d91 0%,#1450b4 55%,#2563eb 130%);border-radius:18px}
+.sp-band{background:linear-gradient(125deg,#0a1730 0%,#0b3d91 58%,#2563eb 135%);border-radius:18px}
+.ss-topbar{background:linear-gradient(90deg,#0b3d91,#2563eb)}
+/* --- search --- */
+.ss2-search input{border-radius:999px;box-shadow:0 10px 30px rgba(2,12,34,.28)}
+.ss2-search input:focus{outline:none;box-shadow:0 0 0 4px rgba(56,189,248,.45),0 10px 30px rgba(2,12,34,.28)}
+.ss2-search-results{border-radius:16px}
+/* --- stat chips --- */
+.ss2-stat{border-radius:14px;background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.30);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ss2-stats.db-stats-light .ss2-stat{border-radius:16px;box-shadow:0 1px 2px rgba(11,45,105,.04),0 10px 26px rgba(11,45,105,.06)}
+/* --- cards --- */
+.card,.daily-card,.news-entry,.typebox{box-shadow:0 1px 2px rgba(11,45,105,.04),0 10px 28px rgba(11,45,105,.06)}
+.ss2-fcard,.db-card{border-radius:18px;box-shadow:0 1px 2px rgba(11,45,105,.04),0 10px 28px rgba(11,45,105,.06)}
+.card:hover,.examtile:hover,.ss2-fcard:hover,.db-card:hover{transform:translateY(-3px);box-shadow:0 3px 6px rgba(11,45,105,.05),0 18px 38px rgba(11,45,105,.13)}
+.db-card{padding:20px 18px}
+.db-continue,.db-progress{border-radius:18px}
+.ss2-fcard .ss2-ic{border-radius:13px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.20)}
+.db-card .db-ic{width:46px;height:46px;border-radius:13px;background:var(--accent-soft);background:color-mix(in srgb,currentColor 12%,transparent);display:flex;align-items:center;justify-content:center;flex:none}
+/* --- section headers --- */
+.ss2-h{display:flex;align-items:center;gap:11px;font-size:1.32rem;margin:30px 0 6px}
+.ss2-h::before{content:"";width:5px;height:1.12em;border-radius:99px;background:linear-gradient(180deg,#2563eb,#0b3d91);flex:none}
+.ss2-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+/* --- buttons --- */
+.btn{background:linear-gradient(135deg,#0b3d91,#2563eb);border-color:transparent;border-radius:999px;box-shadow:0 6px 16px rgba(11,61,145,.24)}
+.btn:hover{background:linear-gradient(135deg,#093271,#1d4fd0);border-color:transparent;box-shadow:0 8px 20px rgba(11,61,145,.28)}
+html[data-theme="dark"] .btn{background:linear-gradient(135deg,#1d4ed8,#3b82f6);border-color:transparent;color:#fff}
+@media (prefers-color-scheme:dark){.btn{background:linear-gradient(135deg,#1d4ed8,#3b82f6);border-color:transparent;color:#fff}}
+.db-card .db-btn{background:var(--accent-soft)}
+.db-portal{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+/* --- nav --- */
+header,.head{box-shadow:0 6px 24px rgba(11,45,105,.07)}
+.nav{padding:14px 0}
+.navlinks button,.navlinks a{border-radius:999px}
+.navlinks button{padding:8px 14px}
+.navlinks button.active,.navlinks .active{background:linear-gradient(135deg,#0b3d91,#2563eb);color:#fff;box-shadow:0 4px 12px rgba(11,61,145,.25)}
+.db-navrow>button,.db-navrow .moredd-btn{border-radius:999px;padding:8px 14px}
+.db-navrow>button.active{background:linear-gradient(135deg,#0b3d91,#2563eb);color:#fff;box-shadow:0 4px 12px rgba(11,61,145,.25)}
+.moredd-panel{border-radius:14px}
+/* --- forms & quiz options --- */
+input,select,textarea{border-radius:10px}
+.dq-opt,.opt{border-radius:12px}
+/* --- footer --- */
+body>footer,body footer.foot{background:linear-gradient(155deg,#0a1730 0%,#0b3d91 135%);color:#dbe7fb;border-top:0;margin-top:28px}
+body>footer a,body footer.foot a{color:#a9c8ff}
+body>footer a:hover,body footer.foot a:hover{color:#fff}
+body>footer h4,body footer.foot h4{color:#fff}
+body>footer .muted,body footer.foot .muted{color:#9db4da}
+footer .footgrid{gap:30px}
+/* --- mobile --- */
+@media (max-width:640px){
+.ss2-h{font-size:1.18rem;margin:24px 0 4px}
+#page-home .ss2-hero h1{font-size:1.6rem}
+.db-card{padding:16px 14px}
+.ss2-stat{padding:10px 12px}
+}
+</style>
 </head>
 <body>
 <div class="ss-topbar"><a href="https://wa.me/923463630508?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20join%20live%20classes" target="_blank" rel="noopener">Live Online Classes — English, Maths, GK, Pak Studies, Islamiyat, Computer | WhatsApp par rabta karein</a></div>
