@@ -1200,6 +1200,14 @@ var QUESTIONS = [
   "exp": "Vitamin A ki kami se raat ko kam dikhai deta hai, jise night blindness kehte hain."
  }
 ];
+/* StudySphere Wave 1 (1 Dec 2026): shuffle each question's options once at load; the answer index follows the correct option. */
+QUESTIONS.forEach(function(item){
+  var order=item.opts.map(function(_,i){return i});
+  for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=order[i];order[i]=order[j];order[j]=t}
+  var old=item.opts.slice();
+  item.opts=order.map(function(i){return old[i]});
+  item.a=order.indexOf(item.a);
+});
 var picked = {};
 var quiz = document.getElementById('quiz');
 QUESTIONS.forEach(function(item, qi){

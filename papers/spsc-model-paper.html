@@ -226,4 +226,29 @@ document.getElementById("modePractice").addEventListener("click",function(){
   document.getElementById("paper").scrollIntoView({behavior:"smooth"});
 });
 </script>
+<script>
+/* StudySphere Wave 1 (1 Dec 2026): shuffle the options of every question on each page load,
+   so the correct answer is not fixed in one position. The answer key follows the correct option. */
+(function(){
+  function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  if(typeof KEY==="undefined")return;
+  document.querySelectorAll(".q").forEach(function(qel){
+    var n=qel.getAttribute("data-n");
+    if(!(n in KEY))return;
+    var ul=qel.querySelector(".opts"); if(!ul)return;
+    var lis=Array.prototype.slice.call(ul.querySelectorAll("li"));
+    if(lis.length<2)return;
+    var correct=lis[KEY[n]]; if(!correct)return;
+    shuf(lis);
+    lis.forEach(function(li,i){
+      ul.appendChild(li);
+      li.setAttribute("data-i",i);
+      li.textContent="ABCD"[i]+". "+li.textContent.replace(/^\s*[A-D]\.\s*/,"");
+      if(li===correct)KEY[n]=i;
+    });
+    var exp=qel.querySelector(".exp");
+    if(exp)exp.innerHTML=exp.innerHTML.replace(/(Answer:\s*)[A-D]/,"$1"+"ABCD"[KEY[n]]);
+  });
+})();
+</script>
 </body></html>
