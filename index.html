@@ -805,6 +805,7 @@ footer .footgrid{gap:30px}
     <div class="ss2-kicker">Your Learning Dashboard</div>
   <h1>Welcome back, Student!</h1>
   <p class="ss2-sub">Aaj kya seekhna chahte ho?</p>
+  <p class="pak-tagline">Free MCQs, Notes &amp; Test Preparation — MR Academy</p>
   <div class="ss2-search">
     <input type="search" id="ss2Search" placeholder="Search books, MCQs, subjects..." aria-label="Search study material" autocomplete="off">
     <div class="ss2-search-results" id="ss2SearchResults" role="listbox"></div>
@@ -816,6 +817,32 @@ footer .footgrid{gap:30px}
 <nav class="db-navrow" aria-label="Main"><button data-page="home" class="active">Home</button><button type="button" class="ss-to-subjects">Subjects</button><button data-page="papers">Past Papers</button><button data-page="library">Books &amp; Notes</button><span class="moredd"><button type="button" class="moredd-btn" aria-haspopup="true">More ▾</button><span class="moredd-panel"><span class="moredd-h">Exam Preparation</span><button type="button" class="ss-to-subjects">Subjects</button><button data-page="mcq">MCQs &amp; Tests</button><button data-goto="exam">Exam Guides</button><span class="moredd-h">Learning Academy</span><button data-page="library">PDF Library</button><button data-page="typing">Typing Practice</button><span class="moredd-h">Career &amp; Opportunities</span><a href="coaching/">Coaching</a><button data-page="scholarships">Scholarships</button><button data-goto="daily">Daily News</button><span class="moredd-h">My Study</span><button type="button" data-ss2page="progress">Progress</button><button data-goto="exam">Timetable</button><button data-goto="exam">Exam Countdown</button><span class="moredd-h">More</span><button data-page="about">About Us</button><button data-page="contact">Contact Us</button></span></span></nav>
 <div class="ss-topbar db-topbar2"><a href="https://wa.me/923463630508?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20join%20live%20classes" target="_blank" rel="noopener">Live Online Classes — English, Maths, GK, Pak Studies, Islamiyat, Computer | WhatsApp par rabta karein</a></div>
 
+
+<div class="pak-wrap" id="pakSubjects">
+  <h2 class="pak-h">MCQs by Subject</h2>
+  <p class="pak-sub">11,562 MCQs — apna subject chunein, ek click mein practice shuru karein.</p>
+  <div class="pak-list">
+    <a class="pak-row" href="#english" data-goto="english"><span class="pak-name">English</span><span class="pak-count">1,106 MCQs</span></a>
+    <a class="pak-row" href="#maths" data-goto="maths"><span class="pak-name">Mathematics</span><span class="pak-count">1,909 MCQs</span></a>
+    <a class="pak-row" href="#gk" data-goto="gk"><span class="pak-name">General Knowledge</span><span class="pak-count">678 MCQs</span></a>
+    <a class="pak-row" href="#science" data-goto="science"><span class="pak-name">General Science</span><span class="pak-count">1,107 MCQs</span></a>
+    <a class="pak-row" href="#computer" data-goto="computer"><span class="pak-name">Computer</span><span class="pak-count">929 MCQs</span></a>
+    <a class="pak-row" href="#pakstudy" data-goto="pakstudy"><span class="pak-name">Pakistan Studies</span><span class="pak-count">880 MCQs</span></a>
+    <a class="pak-row" href="#islamic" data-goto="islamic"><span class="pak-name">Islamiyat</span><span class="pak-count">974 MCQs</span></a>
+    <a class="pak-row" href="mcqs/pedagogy.html"><span class="pak-name">Pedagogy</span><span class="pak-count">708 MCQs</span></a>
+    <a class="pak-row" href="#urdu" data-goto="urdu"><span class="pak-name">Urdu</span><span class="pak-count">200 MCQs</span></a>
+    <a class="pak-row" href="#mcq" data-goto="mcq"><span class="pak-name">Sindhi</span><span class="pak-count">100 MCQs — Test Centre</span></a>
+  </div>
+  <h2 class="pak-h" style="margin-top:22px">Quick Links</h2>
+  <div class="pak-list">
+    <a class="pak-row" href="#mcq" data-goto="mcq"><span class="pak-name">Test Centre — Start a Test</span><span class="pak-count">20 / 50 / 100 sawal</span></a>
+    <a class="pak-row" href="#dailyQuizCard"><span class="pak-name">Daily Quiz</span><span class="pak-count">Aaj ke 10 sawal</span></a>
+    <a class="pak-row" href="#library" data-goto="library"><span class="pak-name">Study Notes &amp; PDF Library</span><span class="pak-count">Books aur notes</span></a>
+    <a class="pak-row" href="#papers" data-goto="papers"><span class="pak-name">Solved Papers</span><span class="pak-count">Past + model papers</span></a>
+    <a class="pak-row" href="#scholarships" data-goto="scholarships"><span class="pak-name">Scholarships</span><span class="pak-count">CSC aur digar</span></a>
+    <a class="pak-row" href="#typing" data-goto="typing"><span class="pak-name">Typing Practice</span><span class="pak-count">Speed test</span></a>
+  </div>
+</div>
 
 <div class="db-grid">
   <button class="db-card" data-goto="mcq"><span class="db-ic" style="color:#2563eb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9zM9 13l2 2 4-4"/></svg></span><h3>Online Tests</h3><p>Practice with instant results</p></button>
@@ -3222,5 +3249,58 @@ if(yb){
   document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll(null);});
 })();
 </script>
+<style id="ss-pak-style">
+/* ===== PAKMCQS-STYLE SIMPLE LAYER (1 Dec 2026) — homepage simplicity =====
+   Mostly white, navy headings, plain 1px borders; gradients, glass and heavy
+   shadows removed. Uses the site's own theme variables, so dark mode keeps
+   working. Content, links, data and wiring untouched. */
+:root{--shadow:none;--r-lg:10px;--r-md:8px;--r-sm:6px}
+html[data-theme="light"]{--bg:#ffffff;--shadow:none;--r-lg:10px;--r-md:8px;--r-sm:6px}
+html[data-theme="dark"]{--shadow:none;--r-lg:10px;--r-md:8px;--r-sm:6px}
+@media (prefers-color-scheme:dark){:root{--shadow:none;--r-lg:10px;--r-md:8px;--r-sm:6px}}
+/* flat bands — no gradients, no glow */
+.ss2-hero,#page-home .ss2-hero,.hero,.quotebanner,.sp-band{background:var(--field);box-shadow:none;border-radius:10px}
+.ss-topbar{background:var(--field)}
+header,.head{box-shadow:none}
+/* search — plain box */
+.ss2-search input{border-radius:8px;box-shadow:none}
+.ss2-search input:focus{box-shadow:0 0 0 3px rgba(37,99,235,.35)}
+.ss2-search-results{border-radius:8px}
+/* stat chips — no glass */
+.ss2-stat{backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:8px;box-shadow:none}
+.ss2-stats.db-stats-light .ss2-stat{box-shadow:none}
+.db-portal{backdrop-filter:none;-webkit-backdrop-filter:none}
+/* cards — plain border, no shadow, no hover lift */
+.card,.daily-card,.news-entry,.typebox,.ss2-fcard,.db-card,.examtile,.item,.db-continue,.db-progress{box-shadow:none;border:1px solid var(--line);border-radius:10px}
+.card:hover,.examtile:hover,.ss2-fcard:hover,.db-card:hover{transform:none;box-shadow:none}
+.ss2-fcard .ss2-ic,.db-card .db-ic{box-shadow:none;border-radius:8px}
+/* section headers — solid bar, plain rule */
+.ss2-h::before{background:var(--field)}
+.ss2-h::after{background:var(--line)}
+/* buttons — flat, small radius */
+.btn{background:var(--field);border-color:transparent;border-radius:8px;box-shadow:none}
+.btn:hover{background:var(--field);border-color:transparent;box-shadow:none;opacity:.92}
+html[data-theme="dark"] .btn{background:var(--field);color:#fff}
+@media (prefers-color-scheme:dark){.btn{background:var(--field)}}
+.navlinks button.active,.navlinks .active,.db-navrow>button.active{background:var(--field);box-shadow:none}
+.moredd-panel{border-radius:8px}
+.dq-opt,.opt{border-radius:8px}
+input,select,textarea{border-radius:8px}
+/* footer — flat dark navy */
+body>footer,body footer.foot{background:#0a1730}
+/* hero tagline */
+.pak-tagline{margin:6px 0 0;font-size:.95rem;color:#dbe7fb}
+/* --- simple homepage lists (PakMCQs-style) --- */
+.pak-wrap{margin:18px 0 0}
+.pak-h{font-family:Poppins,sans-serif;font-size:1.3rem;color:var(--field);margin:0 0 4px}
+.pak-sub{color:var(--ink);opacity:.75;margin:0 0 10px;font-size:.95rem}
+.pak-list{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pak-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);font-size:1rem}
+.pak-row:last-child{border-bottom:0}
+.pak-row:hover{background:rgba(11,61,145,.06);background:color-mix(in srgb,var(--field) 7%,transparent)}
+.pak-name{font-weight:600}
+.pak-count{opacity:.6;font-size:.88rem;white-space:nowrap}
+@media (max-width:640px){.pak-h{font-size:1.15rem}.pak-row{padding:11px 13px;font-size:.96rem}}
+</style>
 </body>
 </html>
