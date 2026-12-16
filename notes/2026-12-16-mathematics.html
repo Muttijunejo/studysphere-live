@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Probability — Chance, Coins, Dice and Cards | StudySphere</title>
+<meta name="description" content="Mathematics notes on probability in simple English with Roman Urdu help: the favourable-over-total formula, coins, dice, playing cards and coloured balls, the complement rule and simple AND/OR questions — key points, test traps and 10 practice MCQs with answer key for SPSC, teaching and screening tests." />
+<link rel="canonical" href="https://muttijunejo.github.io/studysphere-live/notes/2026-12-16-mathematics.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="StudySphere">
+<meta property="og:title" content="Probability — Chance, Coins, Dice and Cards | StudySphere"><meta property="og:description" content="Mathematics notes on probability in simple English with Roman Urdu help: the favourable-over-total formula, coins, dice, playing cards and coloured balls, the complement rule and simple AND/OR questions — key points, test traps and 10 practice MCQs with answer key for SPSC, teaching and screening tests.">
+<meta property="og:url" content="https://muttijunejo.github.io/studysphere-live/notes/2026-12-16-mathematics.html"><meta property="og:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Probability — Chance, Coins, Dice and Cards | StudySphere">
+<meta name="twitter:description" content="Mathematics notes on probability in simple English with Roman Urdu help: the favourable-over-total formula, coins, dice, playing cards and coloured balls, the complement rule and simple AND/OR questions — key points, test traps and 10 practice MCQs with answer key for SPSC, teaching and screening tests."><meta name="twitter:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"StudySphere Home","item":"https://muttijunejo.github.io/studysphere-live/"},
+{"@type":"ListItem","position":2,"name":"Notes","item":"https://muttijunejo.github.io/studysphere-live/#notes"},
+{"@type":"ListItem","position":3,"name":"Probability — Chance, Coins, Dice and Cards","item":"https://muttijunejo.github.io/studysphere-live/notes/2026-12-16-mathematics.html"}]}
+</script>
+<style>
+:root{--bg:#faf8f2;--surface:#fffefa;--surface2:#f2eee3;--ink:#1b201d;--ink2:#54605a;--ink3:#7d8881;--line:#e3ddd0;--line2:#d6cfbc;--accent:#166649;--accent-hover:#12543d;--accent-soft:#e8f0eb;--accent-ink:#fff;--amber:#9a6a14;--amber-soft:#f5ecd6;--r-md:12px}
+@media (prefers-color-scheme: dark){:root{--bg:#141714;--surface:#1b1f1b;--surface2:#222722;--ink:#edf0eb;--ink2:#aab5ac;--ink3:#828d84;--line:#2e352e;--line2:#3a423a;--accent:#4ab78a;--accent-hover:#5fc79b;--accent-soft:#1d2f27;--accent-ink:#0d1511}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.brand{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.back{color:var(--accent);font-weight:600;text-decoration:none;font-size:.92rem}
+h1,h2,h3{font-family:"Lora",serif;line-height:1.3;margin:0 0 .5em}
+h1{font-size:1.7rem;margin-top:6px}
+h2{font-size:1.25rem;margin-top:28px;border-bottom:2px solid var(--accent);padding-bottom:4px}
+h3{font-size:1.05rem;margin-top:18px}
+p{margin:0 0 .8em}
+.meta{font-size:.86rem;color:var(--ink3);font-weight:600}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 12px;font-size:.82rem;font-weight:700;margin:0 6px 6px 0}
+.lede{color:var(--ink2);font-size:1.05rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px;margin:16px 0}
+.formula{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-weight:700;text-align:center;margin:10px 0}
+.ur{color:var(--ink2);font-style:italic}
+ol.mcq,ul.key{padding-left:22px}
+ol.mcq li{margin-bottom:12px}
+ol.mcq .opts{color:var(--ink2)}
+.key-box{background:var(--amber-soft);border:1px solid var(--line2);border-radius:var(--r-md);padding:14px 18px;margin-top:16px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);border-radius:10px;padding:10px 18px;font-weight:600;text-decoration:none;font-size:.95rem;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--accent-hover)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;color:var(--ink3);font-size:.86rem}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid var(--line2);padding:6px 8px;text-align:left;font-size:.95rem}
+th{background:var(--surface2)}
+@media print{
+  .actions,.topbar .back{display:none !important}
+  body{background:#fff;color:#000}
+  .card,.key-box{border-color:#ccc;break-inside:avoid}
+  h2{break-after:avoid}
+}
+</style>
+</head>
+<body><div class="wrap">
+<div class="topbar"><a class="brand" href="../">Study<span>Sphere</span></a><a class="back" href="../">← Back to StudySphere</a></div>
+<p class="meta">Wednesday, 16 December 2026 · Mathematics · SPSC / Teaching / Screening Tests</p>
+<h1>Probability — Chance, Coins, Dice and Cards</h1>
+<p><span class="pill">Mathematics</span> <span class="pill">Probability</span> <span class="pill">10 Practice MCQs</span></p>
+<p class="lede">Chance questions look hard but need only one formula: favourable outcomes divided by total outcomes. These notes cover coins, dice, playing cards and coloured balls in simple English with Roman Urdu help — the exact forms in which probability comes in SPSC and screening tests.</p>
+<div class="actions"><button class="btn" type="button" onclick="window.print()">🖨️ Print / Save as PDF</button><a class="btn ghost" href="../">Back to home page</a></div>
+<p><b>Practice MCQs:</b> Want more Mathematics questions? Try the <a href="../mcqs/maths-percentages.html">Mathematics MCQ practice page</a>.</p>
+<h2>1. What Is Probability?</h2><div class="card"><p><b>Probability</b> measures how likely an event is to happen. For equally likely outcomes, one formula solves almost every test question:</p><p><b>Probability = Number of favourable outcomes ÷ Total number of outcomes</b></p><ul><li>Probability is always between <b>0 and 1</b>. It can be written as a fraction, a decimal or a percentage.</li><li><b>0</b> means impossible — for example, getting 7 on an ordinary die.</li><li><b>1</b> means certain — for example, getting a number from 1 to 6 on a die.</li><li>Always simplify the fraction: 6/52 becomes 3/26, and 26/52 becomes 1/2.</li></ul><p><span class="ur">Roman Urdu: Probability ka matlab hai kisi cheez ke hone ka chance. Formula sirf ek hai: favourable outcomes taqseem total outcomes. Jawab hamesha 0 aur 1 ke darmiyan hota hai.</span></p></div>
+<h2>2. Coins and Dice</h2><div class="card"><table><tr><th>Experiment</th><th>Total outcomes</th><th>Remember</th></tr><tr><td><b>One coin</b></td><td>2 — Head, Tail</td><td>P(Head) = 1/2</td></tr><tr><td><b>Two coins</b></td><td>4 — HH, HT, TH, TT</td><td>P(both heads) = 1/4</td></tr><tr><td><b>One die</b></td><td>6 — 1, 2, 3, 4, 5, 6</td><td>Prime numbers: 2, 3, 5</td></tr></table><ul><li>HT and TH are <b>two different outcomes</b> when two coins are tossed, so P(one head and one tail) = 2/4 = 1/2.</li><li>On a die, even numbers are 2, 4, 6 and odd numbers are 1, 3, 5 — three of each.</li><li>1 is <b>not</b> a prime number. The prime faces on a die are only 2, 3 and 5.</li></ul><p><span class="ur">Roman Urdu: Ek sikka = 2 outcomes, do sikkay = 4 outcomes, ek pasa (die) = 6 outcomes. HT aur TH alag alag ginay jate hain, aur 1 prime number nahi hota.</span></p></div>
+<h2>3. Playing Cards — The 52-Card Deck</h2><div class="card"><ul><li>A standard pack has <b>52 cards</b> in <b>4 suits</b>: hearts, diamonds, clubs and spades. Each suit has <b>13 cards</b>.</li><li><b>Red cards</b> = hearts + diamonds = <b>26</b>. <b>Black cards</b> = clubs + spades = <b>26</b>.</li><li>There are <b>4 aces, 4 kings, 4 queens and 4 jacks</b> — one of each in every suit.</li><li><b>Face cards</b> are Jack, Queen and King: 3 × 4 = <b>12 face cards</b>. The ace is not counted as a face card in most test questions.</li><li>So P(ace) = 4/52 = <b>1/13</b>, P(red card) = 26/52 = <b>1/2</b>, and P(face card) = 12/52 = <b>3/13</b>.</li></ul><p><span class="ur">Roman Urdu: Tash ke 52 patte hote hain — 26 laal, 26 kaale, har qisam ke 4 ikkay (aces). Face cards kul 12 hote hain: Jack, Queen, King.</span></p></div>
+<h2>4. Coloured Balls and the Complement Rule</h2><div class="card"><p>Bag questions are the same formula. If a bag has 3 red and 5 blue balls, total = 8, so P(red) = <b>3/8</b> and P(blue) = <b>5/8</b>.</p><ul><li><b>Complement rule:</b> P(not happening) = 1 − P(happening). So P(not red) = 1 − 3/8 = 5/8.</li><li>This rule is the fastest way for "at least one" and "not" questions.</li><li>Read carefully: "without replacement" means the total goes down by one after the first draw; "with replacement" means the total stays the same.</li></ul><p><span class="ur">Roman Urdu: Thailay mein kul gendain total hoti hain. "Not" wale sawal mein 1 mein se probability ghata dein — ye sab se tez tareeqa hai.</span></p></div>
+<h2>5. AND Means Multiply, OR Means Add</h2><div class="card"><ul><li>When two independent events must <b>both</b> happen, multiply: P(head and then head) = 1/2 × 1/2 = <b>1/4</b>.</li><li>When <b>either</b> of two separate outcomes is accepted, add: on a die, P(2 or 5) = 1/6 + 1/6 = <b>1/3</b>.</li><li>Worked example: a spinner has 10 equal parts and 4 are winning parts, so P(win) = 4/10 = <b>2/5</b>, and P(not win) = 1 − 2/5 = <b>3/5</b>.</li><li>Worked example: P(king) from a deck = 4/52 = 1/13, but P(red king) is only 2/52 = <b>1/26</b>, because only two kings are red.</li></ul><p><span class="ur">Roman Urdu: Dono cheezein ek saath chahiyein (AND) to multiply karein; koi ek bhi chalegi (OR) to add karein.</span></p></div>
+<h2>6. Test Traps — Galti Wale Points</h2><div class="card"><ul><li>Probability can never be more than 1 or less than 0 — if your answer is, you have swapped the fraction.</li><li>HT and TH are two outcomes, so one head and one tail in two coins is 2/4, not 1/4.</li><li>1 is not prime; the prime faces on a die are 2, 3 and 5 only.</li><li>Face cards are 12 (Jack, Queen, King × 4 suits); do not add the 4 aces.</li><li>Red king is 2/52 = 1/26, but any king is 4/52 = 1/13 — read the colour word.</li><li>Always simplify: 4/52 must be written as 1/13 in the options.</li><li>Without replacement the total drops; with replacement it stays the same.</li></ul></div>
+<h2>7. Quick Facts</h2><div class="card"><ul><li>Probability = favourable outcomes ÷ total outcomes; the answer is always between 0 and 1.</li><li>One coin = 2 outcomes, two coins = 4 outcomes (HH, HT, TH, TT), one die = 6 outcomes.</li><li>Deck: 52 cards, 26 red, 26 black, 4 aces, 12 face cards; P(ace) = 1/13.</li><li>P(not happening) = 1 − P(happening).</li><li>AND (both happen) = multiply; OR (either happens) = add.</li><li>Simplify every fraction before matching it with the options.</li></ul></div>
+<h2>8. Practice MCQs</h2><div class="card"><ol><li>A bag contains 3 red and 5 blue balls. One ball is drawn at random. The probability that it is red is:<br>(a) 3/5 &nbsp; (b) 5/8 &nbsp; (c) 3/8 &nbsp; (d) 1/3</li><li>A die is thrown once. The probability of getting a number greater than 4 is:<br>(a) 1/6 &nbsp; (b) 1/3 &nbsp; (c) 1/2 &nbsp; (d) 2/3</li><li>One card is drawn from a pack of 52 cards. The probability that it is an ace is:<br>(a) 1/52 &nbsp; (b) 1/26 &nbsp; (c) 4/13 &nbsp; (d) 1/13</li><li>Two coins are tossed together. The probability of getting heads on both coins is:<br>(a) 1/2 &nbsp; (b) 1/4 &nbsp; (c) 3/4 &nbsp; (d) 1/3</li><li>A bag has 4 green and 6 yellow balls. The probability that a drawn ball is NOT green is:<br>(a) 2/5 &nbsp; (b) 3/5 &nbsp; (c) 1/2 &nbsp; (d) 4/10</li><li>One card is drawn from a pack of 52 cards. The probability that it is a face card is:<br>(a) 3/13 &nbsp; (b) 1/13 &nbsp; (c) 12/13 &nbsp; (d) 1/4</li><li>A die is thrown once. The probability of getting a prime number is:<br>(a) 1/3 &nbsp; (b) 2/3 &nbsp; (c) 1/6 &nbsp; (d) 1/2</li><li>A spinner has 10 equal parts, of which 4 are winning parts. The probability of winning is:<br>(a) 4/6 &nbsp; (b) 2/5 &nbsp; (c) 1/4 &nbsp; (d) 5/2</li><li>The probability of a certain event is:<br>(a) 0 &nbsp; (b) 1/2 &nbsp; (c) 1 &nbsp; (d) 100</li><li>One card is drawn from a pack of 52 cards. The probability that it is a red king is:<br>(a) 1/13 &nbsp; (b) 1/52 &nbsp; (c) 1/26 &nbsp; (d) 2/13</li></ol><p><b>Answer key:</b> 1 — (c) · 2 — (b) · 3 — (d) · 4 — (b) · 5 — (b) · 6 — (a) · 7 — (d) · 8 — (b) · 9 — (c) · 10 — (c)</p></div>
+<p class="meta">StudySphere — free job preparation for SPSC, teaching and screening tests.</p></div></body></html>
