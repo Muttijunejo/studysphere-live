@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Permutations and Combinations — Counting Ways | StudySphere</title>
+<meta name="description" content="Mathematics notes on permutations and combinations in simple English with Roman Urdu help: factorial, nPr when order matters, nCr when order does not matter, committees, handshakes, repeated letters, test traps and 10 practice MCQs with answer key for SPSC and screening tests." />
+<link rel="canonical" href="https://muttijunejo.github.io/studysphere-live/notes/2026-12-30-mathematics.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="StudySphere">
+<meta property="og:title" content="Permutations and Combinations — Counting Ways | StudySphere"><meta property="og:description" content="Mathematics notes on permutations and combinations in simple English with Roman Urdu help: factorial, nPr when order matters, nCr when order does not matter, committees, handshakes, repeated letters, test traps and 10 practice MCQs with answer key for SPSC and screening tests.">
+<meta property="og:url" content="https://muttijunejo.github.io/studysphere-live/notes/2026-12-30-mathematics.html"><meta property="og:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Permutations and Combinations — Counting Ways | StudySphere">
+<meta name="twitter:description" content="Mathematics notes on permutations and combinations in simple English with Roman Urdu help: factorial, nPr when order matters, nCr when order does not matter, committees, handshakes, repeated letters, test traps and 10 practice MCQs with answer key for SPSC and screening tests."><meta name="twitter:image" content="https://muttijunejo.github.io/studysphere-live/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"StudySphere Home","item":"https://muttijunejo.github.io/studysphere-live/"},
+{"@type":"ListItem","position":2,"name":"Notes","item":"https://muttijunejo.github.io/studysphere-live/#notes"},
+{"@type":"ListItem","position":3,"name":"Permutations and Combinations — Counting Ways","item":"https://muttijunejo.github.io/studysphere-live/notes/2026-12-30-mathematics.html"}]}
+</script>
+<style>
+:root{--bg:#faf8f2;--surface:#fffefa;--surface2:#f2eee3;--ink:#1b201d;--ink2:#54605a;--ink3:#7d8881;--line:#e3ddd0;--line2:#d6cfbc;--accent:#166649;--accent-hover:#12543d;--accent-soft:#e8f0eb;--accent-ink:#fff;--amber:#9a6a14;--amber-soft:#f5ecd6;--r-md:12px}
+@media (prefers-color-scheme: dark){:root{--bg:#141714;--surface:#1b1f1b;--surface2:#222722;--ink:#edf0eb;--ink2:#aab5ac;--ink3:#828d84;--line:#2e352e;--line2:#3a423a;--accent:#4ab78a;--accent-hover:#5fc79b;--accent-soft:#1d2f27;--accent-ink:#0d1511}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.brand{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.back{color:var(--accent);font-weight:600;text-decoration:none;font-size:.92rem}
+h1,h2,h3{font-family:"Lora",serif;line-height:1.3;margin:0 0 .5em}
+h1{font-size:1.7rem;margin-top:6px}
+h2{font-size:1.25rem;margin-top:28px;border-bottom:2px solid var(--accent);padding-bottom:4px}
+h3{font-size:1.05rem;margin-top:18px}
+p{margin:0 0 .8em}
+.meta{font-size:.86rem;color:var(--ink3);font-weight:600}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 12px;font-size:.82rem;font-weight:700;margin:0 6px 6px 0}
+.lede{color:var(--ink2);font-size:1.05rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 18px;margin:16px 0}
+.formula{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-weight:700;text-align:center;margin:10px 0}
+.ur{color:var(--ink2);font-style:italic}
+ol.mcq,ul.key{padding-left:22px}
+ol.mcq li{margin-bottom:12px}
+ol.mcq .opts{color:var(--ink2)}
+.key-box{background:var(--amber-soft);border:1px solid var(--line2);border-radius:var(--r-md);padding:14px 18px;margin-top:16px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);border-radius:10px;padding:10px 18px;font-weight:600;text-decoration:none;font-size:.95rem;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--accent-hover)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;color:var(--ink3);font-size:.86rem}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid var(--line2);padding:6px 8px;text-align:left;font-size:.95rem}
+th{background:var(--surface2)}
+@media print{
+  .actions,.topbar .back{display:none !important}
+  body{background:#fff;color:#000}
+  .card,.key-box{border-color:#ccc;break-inside:avoid}
+  h2{break-after:avoid}
+}
+</style>
+</head>
+<body><div class="wrap">
+<div class="topbar"><a class="brand" href="../">Study<span>Sphere</span></a><a class="back" href="../">← Back to StudySphere</a></div>
+<p class="meta">Wednesday, 30 December 2026 · Mathematics · SPSC / Teaching / Screening Tests</p>
+<h1>Permutations and Combinations — Counting Ways</h1>
+<p><span class="pill">Mathematics</span> <span class="pill">Permutations &amp; Combinations</span> <span class="pill">10 Practice MCQs</span></p>
+<p class="lede">Permutations and combinations are a regular Mathematics topic in SPSC and IBA Sukkur screening tests — factorial, nPr when order matters, nCr for committees and handshakes, in simple English with Roman Urdu help.</p>
+<div class="actions"><button class="btn" type="button" onclick="window.print()">🖨️ Print / Save as PDF</button><a class="btn ghost" href="../">Back to home page</a></div>
+<p><b>Practice MCQs:</b> Want more Mathematics questions? Try the <a href="../mcqs/maths-percentages.html">Mathematics MCQ practice page</a>.</p>
+<h2>1. Factorial — The Starting Point</h2><div class="card"><p>The <b>factorial</b> of a number n, written <b>n!</b>, means multiply all whole numbers from n down to 1. For example, 4! = 4 × 3 × 2 × 1 = <b>24</b>, and 5! = 5 × 4 × 3 × 2 × 1 = <b>120</b>.</p><table><tr><th>Factorial</th><th>Value</th><th>Remember</th></tr><tr><td>0!</td><td>1</td><td>Special rule — always 1, never 0</td></tr><tr><td>1!</td><td>1</td><td>—</td></tr><tr><td>3!</td><td>6</td><td>3 × 2 × 1</td></tr><tr><td>4!</td><td>24</td><td>Ways to arrange 4 different things in a row</td></tr><tr><td>6!</td><td>720</td><td>6 × 5 × 4 × 3 × 2 × 1</td></tr></table><ul><li>Arranging <b>n different objects</b> in a row can be done in <b>n!</b> ways.</li><li>Shortcut: n! = n × (n − 1)! — so 7! = 7 × 6! = 7 × 720 = 5,040.</li><li>Cancelling saves time: 8! ÷ 6! = 8 × 7 = 56. Do not expand everything.</li></ul><p><span class="ur">Roman Urdu: Factorial matlab us number se 1 tak sab ko multiply karna. 0! hamesha 1 hota hai, ye test ka mashhoor trap hai.</span></p></div>
+<h2>2. Permutations — When Order Matters</h2><div class="card"><p>A <b>permutation</b> is an arrangement where <b>order matters</b>: first, second and third places are different. The number of ways to arrange <b>r objects chosen from n</b> is:</p><p><b>nPr = n! ÷ (n − r)!</b></p><ul><li><b>Example:</b> In a race of 8 runners, how many ways can gold, silver and bronze be given? Order matters, so 8P3 = 8 × 7 × 6 = <b>336 ways</b>.</li><li><b>Example:</b> A 2-digit code using digits 1–9 without repetition: 9P2 = 9 × 8 = <b>72 codes</b>.</li><li>Quick method: nPr is just <b>r numbers multiplied, starting from n and going down</b>. 7P2 = 7 × 6 = 42.</li><li>Special cases: <b>nPn = n!</b> and <b>nP1 = n</b>.</li></ul><p><span class="ur">Roman Urdu: Permutation mein tartib (order) ahem hai — pehla, doosra, teesra alag alag hain. Formula: nPr = n! / (n−r)!.</span></p></div>
+<h2>3. Combinations — When Order Does Not Matter</h2><div class="card"><p>A <b>combination</b> is a selection where <b>order does not matter</b>: choosing Ali and Sara for a committee is the same as Sara and Ali. The number of ways to choose <b>r objects from n</b> is:</p><p><b>nCr = n! ÷ (r! × (n − r)!)</b></p><table><tr><th>Situation</th><th>Order matters?</th><th>Use</th></tr><tr><td>President, secretary, treasurer from 10 people</td><td>Yes — posts are different</td><td>10P3 = 720</td></tr><tr><td>Committee of 3 from 10 people</td><td>No — only membership</td><td>10C3 = 120</td></tr><tr><td>Handshakes among 10 people</td><td>No — A–B is same as B–A</td><td>10C2 = 45</td></tr><tr><td>First three positions in a race</td><td>Yes</td><td>Permutation</td></tr></table><ul><li><b>Example:</b> Choose a committee of 3 from 8 students: 8C3 = (8 × 7 × 6) ÷ (3 × 2 × 1) = <b>56 ways</b>.</li><li>Useful rules: <b>nC0 = 1</b>, <b>nCn = 1</b>, <b>nC1 = n</b>, and <b>nCr = nC(n−r)</b> — so 10C8 = 10C2 = 45, the easier side.</li><li>Relation: <b>nPr = nCr × r!</b> — permutations are always more because every selection can be arranged r! ways.</li></ul><p><span class="ur">Roman Urdu: Combination mein sirf chunna hai, tartib nahi. Committee aur handshake hamesha combination hain; race aur ohday (posts) permutation.</span></p></div>
+<h2>4. Repeated Letters and Mixed Problems</h2><div class="card"><ul><li><b>Repeated letters:</b> ways to arrange a word = (total letters)! ÷ (repeat counts)! for each repeated letter. BOOK has 4 letters with O repeated twice: 4! ÷ 2! = 24 ÷ 2 = <b>12 ways</b>.</li><li><b>AND means multiply:</b> choose 2 boys from 5 <b>and</b> 1 girl from 4 → 5C2 × 4C1 = 10 × 4 = <b>40 ways</b>.</li><li><b>OR means add:</b> choose 1 boy from 5 <b>or</b> 1 girl from 4 → 5 + 4 = <b>9 ways</b>.</li><li><b>At least one:</b> total ways minus ways with none. Committees of 3 from 5 boys and 4 girls with at least one girl = 9C3 − 5C3 = 84 − 10 = <b>74</b>.</li><li>First decide: <b>arrange (P)</b> or <b>select (C)</b>? This one decision solves most test questions.</li></ul><p><span class="ur">Roman Urdu: Dohrate haroof hon to repeat ke factorial se divide karein. 'Aur' (and) par multiply, 'ya' (or) par add — ye asool yaad rakhein.</span></p></div>
+<h2>5. Test Traps — Galti Wale Points</h2><div class="card"><ul><li>0! = 1, not 0 — the most common factorial trap in job tests.</li><li>Committee, team, group and handshake questions are combinations; president/secretary, race positions and codes are permutations.</li><li>nCr = nC(n−r): 12C10 is easier as 12C2 = 66. Always take the smaller r.</li><li>For repeated letters, divide by the factorial of each repeat count — BOOK is 4! ÷ 2!, not 4!.</li><li>Permutations are larger than combinations for the same n and r, because order creates extra arrangements.</li><li>Cancel factorials instead of expanding: 9! ÷ 7! = 9 × 8 = 72.</li></ul></div>
+<h2>6. Quick Facts</h2><div class="card"><ul><li>n! means n × (n−1) × ... × 1, and 0! = 1.</li><li>Permutation (order matters): nPr = n! ÷ (n−r)!.</li><li>Combination (order does not matter): nCr = n! ÷ (r! × (n−r)!).</li><li>Committee and handshake = combination; posts, race positions and codes = permutation.</li><li>nC0 = 1, nCn = 1, nC1 = n, and nCr = nC(n−r).</li><li>Repeated letters: total! divided by each repeat count!; AND = multiply, OR = add.</li></ul></div>
+<h2>7. Practice MCQs</h2><div class="card"><ol><li>What is the value of 6! ?<br>(a) 120 &nbsp; (b) 360 &nbsp; (c) 720 &nbsp; (d) 5,040</li><li>What is the value of 7P2 ?<br>(a) 14 &nbsp; (b) 21 &nbsp; (c) 35 &nbsp; (d) 42</li><li>What is the value of 6C2 ?<br>(a) 12 &nbsp; (b) 15 &nbsp; (c) 30 &nbsp; (d) 36</li><li>In how many ways can 4 different books be arranged on a shelf?<br>(a) 12 &nbsp; (b) 16 &nbsp; (c) 24 &nbsp; (d) 32</li><li>A committee of 3 students is to be chosen from 8 students. In how many ways can it be chosen?<br>(a) 24 &nbsp; (b) 56 &nbsp; (c) 112 &nbsp; (d) 336</li><li>What is the value of 5P5 ?<br>(a) 25 &nbsp; (b) 60 &nbsp; (c) 100 &nbsp; (d) 120</li><li>If 10 people each shake hands with every other person once, how many handshakes take place?<br>(a) 20 &nbsp; (b) 45 &nbsp; (c) 90 &nbsp; (d) 100</li><li>What is the value of nC0 for any value of n?<br>(a) 0 &nbsp; (b) 1 &nbsp; (c) n &nbsp; (d) n!</li><li>In how many ways can the letters of the word BOOK be arranged?<br>(a) 6 &nbsp; (b) 12 &nbsp; (c) 24 &nbsp; (d) 48</li><li>What is the value of 8P3 ?<br>(a) 56 &nbsp; (b) 120 &nbsp; (c) 336 &nbsp; (d) 512</li></ol><p><b>Answer key:</b> 1 — (c) · 2 — (d) · 3 — (b) · 4 — (c) · 5 — (b) · 6 — (d) · 7 — (b) · 8 — (b) · 9 — (b) · 10 — (c)</p></div>
+<p class="meta">StudySphere — free job preparation for SPSC, teaching and screening tests.</p></div></body></html>
